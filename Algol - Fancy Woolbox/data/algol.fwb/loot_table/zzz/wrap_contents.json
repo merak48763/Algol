@@ -1,5 +1,5 @@
 {
-  "type": "command",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
