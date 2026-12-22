@@ -1,38 +1,31 @@
 # For test purpose only
-# Current test environment: 1.21.11
+# Current test environment: 26.4
 
 meta:
   mecha:
     readonly: true
-    commands: https://raw.githubusercontent.com/misode/mcmeta/refs/tags/1.21.11-summary/commands/data.min.json
 
 data_pack:
   name: algol-dp
   description: Algol DP test build
-  min_format: 94
-  max_format: 94
+  min_format: 129
+  max_format: 129
   load:
     - Algol - Core
-    - Algol - Core/polyfill-107
-    - Algol - Core/polyfill-101
     - Algol - Controllable Attack Timer
-    - Algol - Controllable Attack Timer/polyfill-107
-    - Algol - Controllable Attack Timer/polyfill-101
     - Algol - Death Drop
-    - Algol - Death Drop/polyfill-107
     - Algol - Dialog Manager
     - Algol - Fancy Woolbox
-    - Algol - Fancy Woolbox/polyfill-107
     - Algol - Loot Utilities
-    - Algol - Loot Utilities/polyfill-107
 
 resource_pack:
   name: algol-rp
   description: Algol RP test build
-  min_format: 75
-  max_format: 75
+  min_format: 104
+  max_format: 104
   load: Algol - Resources
 
-pipeline:
+require:
   - beet.contrib.unknown_files
+pipeline:
   - mecha
