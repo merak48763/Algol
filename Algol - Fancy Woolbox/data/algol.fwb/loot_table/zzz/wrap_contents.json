@@ -1,5 +1,5 @@
 {
-  "type": "command",
+  "type": "chest",
   "pools": [
     {
       "rolls": 1,
@@ -13,8 +13,7 @@
               "components": {
                 "custom_data": "{smithed: {ignore: {everything: 1b}}}",
                 "equippable": {
-                  "slot": "saddle",
-                  "equip_sound": "intentionally_empty"
+                  "slot": "saddle"
                 },
                 "enchantments": {
                   "binding_curse": 1,

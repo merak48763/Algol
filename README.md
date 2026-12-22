@@ -3,7 +3,7 @@
 This project contains datapacks that implements some frequently-used features in Minecraft maps (mainly CTM).  
 To avoid maps all looking the same, most of the features are utilities rather than cool mechanisms.
 
-Target Minecraft version: 1.21.11 ~ 26.3
+Target Minecraft version: 1.21.11 ~ 26.4
 
 > [!IMPORTANT]
 > The packs in this repository are maintained primarily for my own use.  
